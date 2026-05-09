@@ -1,0 +1,99 @@
+/* --- UNIVERSAL STYLES --- */
+:root {
+    --navy: #001f3f;       
+    --white: #ffffff;
+    --light-gray: #f4f4f4; 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif; 
+}
+
+body { line-height: 1.6; color: #333; }
+
+/* --- GLOBAL COMPONENTS --- */
+.utility-bar {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 10px 10%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+}
+
+header {
+    background: var(--white);
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-left: 30px; }
+nav ul li a { 
+    text-decoration: none; 
+    color: var(--navy); 
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Innovation: Hover Effect */
+nav ul li a:hover { color: #0066cc; border-bottom: 2px solid #0066cc; }
+
+/* --- SECTION LAYOUTS --- */
+section { padding: 80px 10%; }
+h2 { color: var(--navy); margin-bottom: 30px; text-align: center; }
+
+/* About Section Flexbox */
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-img img { 
+    width: 100%; 
+    max-width: 500px; 
+    border-radius: 15px; 
+}
+
+/* Faculty Vertical Directory */
+.faculty-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.faculty-card {
+    background: var(--light-gray);
+    padding: 20px;
+    border-left: 5px solid var(--navy);
+}
+
+/* Form Styling */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+input, textarea { padding: 12px; border: 1px solid #ccc; border-radius: 5px; }
+
+footer {
+    background-color: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 20px;
+}
